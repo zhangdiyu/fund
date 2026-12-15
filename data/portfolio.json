@@ -7,11 +7,11 @@
     "currency": "CNY",
     "shares": 10000,
     "costPrice": 40.12,
-    "currentPrice": 42.44,
-    "currentValue": 424400,
+    "currentPrice": 42.51,
+    "currentValue": 425100,
     "estimatedDividendYield": 0.05,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       7
     ]
@@ -24,11 +24,11 @@
     "currency": "CNY",
     "shares": 3636,
     "costPrice": 110,
-    "currentPrice": 105.3,
-    "currentValue": 382870.8,
+    "currentPrice": 105.45,
+    "currentValue": 383416.2,
     "estimatedDividendYield": 0.05,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       7
     ]
@@ -41,11 +41,11 @@
     "currency": "CNY",
     "shares": 46154,
     "costPrice": 6.5,
-    "currentPrice": 5.46,
-    "currentValue": 252000.84,
+    "currentPrice": 5.48,
+    "currentValue": 252923.92,
     "estimatedDividendYield": 0.05,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       7
     ]
@@ -58,11 +58,11 @@
     "currency": "HKD",
     "shares": 3200,
     "costPrice": 124.9,
-    "currentPrice": 128.5,
-    "currentValue": 411200,
+    "currentPrice": 121.7,
+    "currentValue": 389440,
     "estimatedDividendYield": 0.04,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       3,
       6,
@@ -78,11 +78,11 @@
     "currency": "CNY",
     "shares": 200000,
     "costPrice": 1.685,
-    "currentPrice": 1.474,
-    "currentValue": 294800,
+    "currentPrice": 1.455,
+    "currentValue": 291000,
     "estimatedDividendYield": 0.06,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       7
     ]
@@ -99,7 +99,7 @@
     "currentValue": 1000000,
     "estimatedDividendYield": 0.01,
     "isManual": true,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": []
   },
   {
@@ -114,7 +114,7 @@
     "currentValue": 500000,
     "estimatedDividendYield": 0.03,
     "isManual": true,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       6
     ]
@@ -131,7 +131,7 @@
     "currentValue": 300000,
     "estimatedDividendYield": 0.02,
     "isManual": true,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       1,
       2,
@@ -155,11 +155,11 @@
     "currency": "SGD",
     "shares": 2000,
     "costPrice": 52.04,
-    "currentPrice": 48.32,
-    "currentValue": 96640,
+    "currentPrice": 47.59,
+    "currentValue": 95180,
     "estimatedDividendYield": 0.12,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       1,
       2,
@@ -183,11 +183,11 @@
     "currency": "SGD",
     "shares": 700,
     "costPrice": 57.14,
-    "currentPrice": 53.02,
-    "currentValue": 37114,
+    "currentPrice": 52.24,
+    "currentValue": 36568,
     "estimatedDividendYield": 0.1,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       1,
       2,
@@ -211,11 +211,11 @@
     "currency": "SGD",
     "shares": 500,
     "costPrice": 100,
-    "currentPrice": 100.47,
-    "currentValue": 50235,
+    "currentPrice": 100.56,
+    "currentValue": 50280,
     "estimatedDividendYield": 0.045,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       1,
       2,
@@ -243,7 +243,7 @@
     "currentValue": 40000,
     "estimatedDividendYield": 0.035,
     "isManual": true,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       6
     ]
@@ -256,11 +256,11 @@
     "currency": "HKD",
     "shares": 500,
     "costPrice": 615.19,
-    "currentPrice": 662.89,
-    "currentValue": 331445,
+    "currentPrice": 641.02,
+    "currentValue": 320510,
     "estimatedDividendYield": 0.013,
     "isManual": false,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       3,
       6,
@@ -280,7 +280,7 @@
     "currentValue": 150000,
     "estimatedDividendYield": 0.04,
     "isManual": true,
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "dividendMonths": [
       6
     ]
