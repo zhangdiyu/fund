@@ -894,5 +894,15 @@
       "overseas": 1548099.2238539313,
       "estimatedMonthlyCashFlow": 18354.260220677308
     }
+  },
+  {
+    "id": "snap-1797875766918",
+    "date": "2026-12-21",
+    "totalValueRMB": 5070987.721320083,
+    "summary": {
+      "domestic": 3474098.6914857957,
+      "overseas": 1596889.0298342872,
+      "estimatedMonthlyCashFlow": 18671.257116846737
+    }
   }
 ]
